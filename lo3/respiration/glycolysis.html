@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glycolysis | Aerobic and anaerobic respiration | IFY Biology</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<link rel="stylesheet" href="respiration.css">
+</head>
+<body data-page="glycolysis" data-lenses>
+<main>
+<span class="ac">AC3.9</span>
+<h1>Glycolysis</h1>
+<p class="lede">Glucose is too stable to break down without a push. The cell spends two ATP to start, then gets four back.</p>
+
+<div class="think"><p><b>Predict.</b> Glucose has six carbons and pyruvate has three. How many pyruvate molecules does one glucose give, and is any carbon dioxide released in this stage?</p>
+<details><summary>Compare with this answer</summary><p>Two pyruvate. 2 × 3C = 6C, so every carbon is still accounted for and no carbon dioxide is released in glycolysis.</p></details></div>
+
+<h2>Step through it</h2>
+<div class="stepper">
+<div class="flow">
+  <div class="place l-location">Cytosol</div>
+  <div class="mol" data-at="1"><b>Glucose</b><span class="c" data-c="6"></span><span class="n">6C</span></div>
+  <div class="arrow"><span class="tag l-energy">2 ATP → 2 ADP</span><span class="tag plain">phosphorylation</span></div>
+  <div class="mol" data-at="1"><b>Fructose 1,6-bisphosphate</b><span class="c" data-c="6" data-p="2"></span><span class="n">6C with two phosphate groups</span></div>
+  <div class="arrow" data-from="2"><span class="tag plain">splitting</span></div>
+  <div class="pair" data-from="2">
+    <div class="mol" data-at="2"><b>Triose phosphate</b><span class="c" data-c="3" data-p="1"></span><span class="n">3C</span></div>
+    <div class="mol" data-at="2"><b>Triose phosphate</b><span class="c" data-c="3" data-p="1"></span><span class="n">3C</span></div>
+  </div>
+  <div class="arrow" data-from="3"><span class="tag l-hydrogen">2 NAD → 2 reduced NAD</span><span class="tag plain">oxidation</span><span class="tag l-energy">4 ADP + 4 P<sub>i</sub> → 4 ATP</span></div>
+  <div class="pair" data-from="3">
+    <div class="mol" data-at="3"><b>Pyruvate</b><span class="c" data-c="3"></span><span class="n">3C</span></div>
+    <div class="mol" data-at="3"><b>Pyruvate</b><span class="c" data-c="3"></span><span class="n">3C</span></div>
+  </div>
+</div>
+<ol class="stepper-text">
+  <li><b>Phosphorylation of glucose.</b> Two ATP are hydrolysed and their phosphate groups are added to glucose. The product is fructose 1,6-bisphosphate (6C). This costs ATP, and it makes the molecule reactive enough to split.</li>
+  <li><b>Splitting.</b> Fructose 1,6-bisphosphate (6C) splits into two molecules of triose phosphate (3C). From here on, everything happens twice for each glucose.</li>
+  <li><b>Oxidation to pyruvate.</b> Each triose phosphate is oxidised: hydrogen is removed and accepted by NAD, giving reduced NAD. ATP is made by substrate-level phosphorylation, two for each triose phosphate. The products are two pyruvate (3C).</li>
+  <li><b>The balance for one glucose.</b> 4 ATP made − 2 ATP used = <b>net 2 ATP</b>. Also 2 reduced NAD and 2 pyruvate. No oxygen was used and no carbon dioxide was released.</li>
+</ol>
+</div>
+
+<div class="ledger"><h3>Ledger after glycolysis, for one glucose</h3><dl>
+<div class="l-energy"><dt>ATP made directly</dt><dd>2 net</dd></div>
+<div class="l-hydrogen"><dt>Reduced NAD</dt><dd>2</dd></div>
+<div class="l-hydrogen"><dt>Reduced FAD</dt><dd>0</dd></div>
+<div class="l-carbon"><dt>CO<sub>2</sub> released</dt><dd>0</dd></div>
+</dl></div>
+
+<h2>The four questions</h2>
+<div class="four">
+  <div class="l-carbon"><h3>Carbon</h3><p>6C → 2 × 3C. All six carbons are now in two pyruvate molecules. None is lost.</p></div>
+  <div class="l-energy"><h3>Energy</h3><p>2 ATP used, 4 ATP made, net gain of 2 ATP. Most of the energy from glucose is still held in pyruvate and in reduced NAD.</p></div>
+  <div class="l-hydrogen"><h3>Hydrogen and electrons</h3><p>Triose phosphate is oxidised. 2 NAD accept the hydrogen and become 2 reduced NAD.</p></div>
+  <div class="l-location"><h3>Location</h3><p>Cytosol. The enzymes for glycolysis are in the cytosol, so this stage does not need mitochondria or oxygen.</p></div>
+</div>
+
+<div class="check">
+  <p class="check-q">A student writes: "Glycolysis produces 4 ATP." How should this be corrected?</p>
+  <button data-ok data-why="4 ATP are made, but 2 ATP were used to phosphorylate glucose. The net production is 2 ATP per glucose.">The net production is 2 ATP, because 2 ATP are used at the start</button>
+  <button data-why="No ATP is made by oxidative phosphorylation here. In glycolysis ATP is made by substrate-level phosphorylation.">It produces 4 ATP by oxidative phosphorylation</button>
+  <button data-why="Glycolysis has a net gain. 4 made and 2 used leaves 2.">It produces no ATP overall</button>
+</div>
+<div class="check">
+  <p class="check-q">In glycolysis, what happens to NAD?</p>
+  <button data-why="NAD gains hydrogen. Gaining hydrogen is reduction, so NAD is reduced.">It is oxidised to form reduced NAD</button>
+  <button data-ok data-why="NAD accepts the hydrogen removed from triose phosphate. Triose phosphate is oxidised and NAD is reduced.">It is reduced, because it accepts hydrogen from triose phosphate</button>
+  <button data-why="NAD is a coenzyme that carries hydrogen. It does not carry phosphate groups.">It is phosphorylated by ATP</button>
+</div>
+<div class="think"><p><b>Think ahead.</b> A cell has only a small amount of NAD. If all of it became reduced NAD and stayed that way, what would happen to glycolysis?</p>
+<details><summary>Compare with this answer</summary><p>Glycolysis would stop, because there would be no NAD left to accept hydrogen from triose phosphate. Reduced NAD has to give up its hydrogen somewhere so that NAD is regenerated. Hold on to this idea. It explains both the electron transport chain and anaerobic respiration.</p></details></div>
+
+<div class="lost"><h3>Marks routinely lost</h3><ul>
+<li>Giving 4 ATP as the yield without saying net 2.</li>
+<li>Placing glycolysis in the mitochondrion or the "cytoplasm of the mitochondrion". It is in the cytosol.</li>
+<li>Saying glycolysis needs oxygen. It does not.</li>
+<li>Writing that glucose "splits into pyruvate" in one step and leaving out phosphorylation.</li>
+</ul></div>
+</main>
+<script src="module.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="respiration.js"></script>
+</body>
+</html>

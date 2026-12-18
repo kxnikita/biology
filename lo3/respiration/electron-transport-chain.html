@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electron transport chain | Aerobic and anaerobic respiration | IFY Biology</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<link rel="stylesheet" href="respiration.css">
+</head>
+<body data-page="etc" data-lenses>
+<main>
+<span class="ac">AC3.10 and AC3.11</span>
+<h1>Electron transport chain</h1>
+<p class="lede">Ten reduced NAD and two reduced FAD arrive at the inner membrane carrying hydrogen. This is where their energy is finally transferred to ATP, and where oxygen is used.</p>
+
+<h2>Watch it run, then break it</h2>
+<p>Start with the working chain. Then remove the oxygen, or add cyanide, and see what stops.</p>
+<div class="switch" data-target="#etc" role="group" aria-label="Conditions">
+  <button data-mode="normal">Oxygen present</button>
+  <button data-mode="noo2">No oxygen</button>
+  <button data-mode="cyanide">Cyanide added</button>
+</div>
+<div id="etc" class="wide">
+<figure class="figure wide">
+<svg viewBox="0 0 760 420" role="img" aria-label="The inner mitochondrial membrane with three protein carriers and ATP synthase. Electrons pass along the carriers to oxygen. Protons are pumped into the intermembrane space and return through ATP synthase.">
+  <defs>
+    <marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6a4fb3"/></marker>
+    <marker id="ae" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c98300"/></marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="140" fill="#eee9fb"/>
+  <rect x="0" y="140" width="760" height="80" fill="#d5dee8"/>
+  <rect x="0" y="220" width="760" height="200" fill="#fdf8ea"/>
+  <text x="14" y="24" font-size="15" font-weight="700" fill="#0f8b8d" class="l-location">Intermembrane space</text>
+  <text x="14" y="186" font-size="15" font-weight="700" fill="#0f8b8d" class="l-location">Inner membrane (crista)</text>
+  <text x="14" y="408" font-size="15" font-weight="700" fill="#0f8b8d" class="l-location">Matrix</text>
+  <!-- carriers -->
+  <g><rect x="190" y="126" width="74" height="108" rx="22" fill="#fff" stroke="#16233a" stroke-width="2.5"/><rect x="340" y="126" width="74" height="108" rx="22" fill="#fff" stroke="#16233a" stroke-width="2.5"/><rect x="490" y="126" width="74" height="108" rx="22" fill="#fff" stroke="#16233a" stroke-width="2.5"/>
+  <text x="452" y="120" text-anchor="middle" font-size="13" fill="#4a5a72">protein carriers</text></g>
+  <!-- electron flow -->
+  <g class="l-energy"><path class="eflow" d="M227 180 L377 180 L527 180 L527 262" fill="none" stroke="#c98300" stroke-width="5" stroke-dasharray="10 8" marker-end="url(#ae)"/>
+  <text x="302" y="172" text-anchor="middle" font-size="14" font-weight="700" fill="#8a5a00">e⁻</text><text x="452" y="172" text-anchor="middle" font-size="14" font-weight="700" fill="#8a5a00">e⁻</text></g>
+  <!-- hydrogen delivery -->
+  <g class="l-hydrogen"><text x="150" y="286" text-anchor="middle" font-size="15" font-weight="700" fill="#6a4fb3">reduced NAD</text><path d="M170 268 L205 238" stroke="#6a4fb3" stroke-width="2.5" marker-end="url(#av)"/><text class="regen" x="150" y="308" text-anchor="middle" font-size="14" fill="#6a4fb3">→ NAD (reused)</text>
+  <text x="330" y="286" text-anchor="middle" font-size="15" font-weight="700" fill="#6a4fb3">reduced FAD</text><path d="M345 268 L362 240" stroke="#6a4fb3" stroke-width="2.5" marker-end="url(#av)"/><text class="regen" x="330" y="308" text-anchor="middle" font-size="14" fill="#6a4fb3">→ FAD (reused)</text></g>
+  <!-- proton pumping -->
+  <g class="l-hydrogen pump"><path d="M227 128 L227 74" stroke="#6a4fb3" stroke-width="3" marker-end="url(#av)"/><path d="M377 128 L377 74" stroke="#6a4fb3" stroke-width="3" marker-end="url(#av)"/><path d="M527 128 L527 74" stroke="#6a4fb3" stroke-width="3" marker-end="url(#av)"/>
+  <text x="227" y="62" text-anchor="middle" font-size="16" font-weight="900" fill="#6a4fb3">H⁺</text><text x="377" y="62" text-anchor="middle" font-size="16" font-weight="900" fill="#6a4fb3">H⁺</text><text x="527" y="62" text-anchor="middle" font-size="16" font-weight="900" fill="#6a4fb3">H⁺</text>
+  <text x="377" y="36" text-anchor="middle" font-size="14" fill="#6a4fb3">high concentration of protons builds up here</text></g>
+  <!-- oxygen -->
+  <g class="oxy"><rect x="440" y="268" width="176" height="56" rx="8" fill="#fff" stroke="#16233a" stroke-width="2"/><text x="528" y="291" text-anchor="middle" font-size="14" font-weight="700">oxygen + H⁺ + e⁻</text><text x="528" y="312" text-anchor="middle" font-size="14" font-weight="700">→ water</text></g>
+  <g class="nooxy"><rect x="440" y="268" width="176" height="56" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="2"/><text x="528" y="291" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e">no oxygen to accept</text><text x="528" y="312" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e">the electrons</text></g>
+  <g class="cn"><path d="M498 150 L556 210 M556 150 L498 210" stroke="#b3261e" stroke-width="8" stroke-linecap="round"/><text x="527" y="250" text-anchor="middle" font-size="14" font-weight="900" fill="#b3261e">cyanide</text></g>
+  <!-- ATP synthase -->
+  <g><rect x="652" y="120" width="52" height="104" rx="10" fill="#fff" stroke="#16233a" stroke-width="2.5"/><circle cx="678" cy="250" r="34" fill="#fff" stroke="#16233a" stroke-width="2.5"/><text x="648" y="212" text-anchor="end" font-size="12" fill="#4a5a72">ATP synthase</text></g>
+  <g class="l-hydrogen back"><path d="M678 70 L678 214" stroke="#6a4fb3" stroke-width="3" marker-end="url(#av)"/><text x="678" y="62" text-anchor="middle" font-size="16" font-weight="900" fill="#6a4fb3">H⁺</text></g>
+  <g class="l-energy"><text class="atp" x="660" y="350" text-anchor="middle" font-size="15" font-weight="900" fill="#8a5a00">ADP + Pᵢ → ATP</text><text class="noatp" x="660" y="350" text-anchor="middle" font-size="15" font-weight="900" fill="#b3261e">no ATP made</text></g>
+</svg>
+<figcaption>Not to scale. A real crista holds many copies of each carrier and of ATP synthase.</figcaption>
+</figure>
+
+<div data-show="normal">
+<h3>What happens, in order</h3>
+<ol>
+  <li class="l-hydrogen">Reduced NAD and reduced FAD transfer their hydrogen atoms to protein carriers in the inner mitochondrial membrane. NAD and FAD are regenerated and return to the earlier stages.</li>
+  <li class="l-hydrogen">Each hydrogen atom splits into a proton (H<sup>+</sup>) and an electron (e<sup>−</sup>).</li>
+  <li class="l-energy">The electrons pass from carrier to carrier along the electron transport chain, releasing energy as they go.</li>
+  <li class="l-hydrogen">That energy is used to transfer protons across the inner membrane, from the matrix into the intermembrane space. A high proton concentration builds up there.</li>
+  <li class="l-energy">Protons return to the matrix by facilitated diffusion through ATP synthase. This flow provides the energy to make ATP from ADP and P<sub>i</sub>. This is chemiosmosis.</li>
+  <li>At the end of the chain, oxygen accepts the electrons and protons to form water. Oxygen is the final electron acceptor.</li>
+</ol>
+<p>Making ATP in this way is called <b>oxidative phosphorylation</b>. You do not need the mechanism inside ATP synthase.</p>
+<div class="note"><p><b>Oxygen at the end of the chain:</b> O<sub>2</sub> + 4e<sup>−</sup> + 4H<sup>+</sup> → 2H<sub>2</sub>O</p></div>
+</div>
+
+<div data-show="noo2">
+<h3>Without oxygen</h3>
+<ol>
+  <li>There is nothing to accept electrons from the last carrier, so electrons cannot leave the chain.</li>
+  <li>Electron flow along the whole chain stops.</li>
+  <li>No energy is released, so protons are no longer transferred into the intermembrane space and the proton gradient is lost.</li>
+  <li class="l-energy">No protons flow through ATP synthase, so oxidative phosphorylation stops.</li>
+  <li class="l-hydrogen">Reduced NAD and reduced FAD cannot pass on their hydrogen, so NAD and FAD are not regenerated.</li>
+  <li>With no NAD or FAD, the link reaction and the Krebs cycle stop too. Only glycolysis can continue, and only if NAD is regenerated another way. That is the next page.</li>
+</ol>
+</div>
+
+<div data-show="cyanide">
+<h3>With cyanide</h3>
+<p>Cyanide is a respiratory inhibitor. It inhibits the final carrier in the chain, so electrons cannot be passed to oxygen even though oxygen is present.</p>
+<ol>
+  <li>Electrons cannot leave the last carrier, so electron flow along the whole chain stops.</li>
+  <li>Protons are no longer transferred into the intermembrane space and the proton gradient is lost.</li>
+  <li class="l-energy">ATP synthase stops making ATP. Oxidative phosphorylation stops.</li>
+  <li class="l-hydrogen">Reduced NAD and reduced FAD build up. NAD and FAD are not regenerated, so the link reaction and Krebs cycle stop.</li>
+  <li>Oxygen is no longer used, so oxygen uptake falls even though oxygen is available.</li>
+  <li>The cell is left with only the 2 ATP per glucose from glycolysis. Cells with a high ATP demand, such as nerve and heart muscle cells, cannot survive on this.</li>
+</ol>
+<p>Compare this list with "No oxygen". The consequences are the same, because in both cases the electrons have nowhere to go.</p>
+</div>
+</div>
+
+<h2>Two jobs, often confused</h2>
+<div class="scroll"><table>
+<tr><th></th><th>Electron transport chain</th><th>Chemiosmosis</th></tr>
+<tr><td>What it does</td><td>Builds the proton gradient</td><td>Uses the proton gradient</td></tr>
+<tr><td>What moves</td><td>Electrons, along the carriers</td><td>Protons, across the membrane through ATP synthase</td></tr>
+<tr><td>Energy</td><td>Energy from electrons is used to move protons against their gradient</td><td>Protons move down their gradient by facilitated diffusion, providing energy to make ATP</td></tr>
+</table></div>
+<div class="think"><p><b>Predict.</b> Oxygen and reduced NAD are both present, but the inner membrane has become leaky to protons. What happens to ATP production?</p>
+<details><summary>Compare with this answer</summary><p>It falls. Protons leak back to the matrix without passing through ATP synthase, so the gradient cannot build up. Electron transport alone does not make ATP. The gradient does.</p></details></div>
+
+<h2>The four questions</h2>
+<div class="four">
+  <div class="l-carbon"><h3>Carbon</h3><p>None. All the carbon left as CO<sub>2</sub> in the link reaction and Krebs cycle. This stage deals only with hydrogen.</p></div>
+  <div class="l-energy"><h3>Energy</h3><p>Energy released by electrons moves protons. The proton gradient drives ATP synthase. Most of the ATP in aerobic respiration is made here.</p></div>
+  <div class="l-hydrogen"><h3>Hydrogen and electrons</h3><p>Reduced NAD and reduced FAD give up hydrogen and are regenerated. The hydrogen ends up in water.</p></div>
+  <div class="l-location"><h3>Location</h3><p>Cristae. A membrane is essential because protons must be kept on one side to build a gradient. Folding gives a large surface area for carriers and ATP synthase.</p></div>
+</div>
+
+<div class="check">
+  <p class="check-q">What is the role of oxygen in aerobic respiration?</p>
+  <button data-why="Oxygen never reacts with glucose directly in respiration.">It reacts with glucose in glycolysis</button>
+  <button data-why="The oxygen atoms in CO<sub>2</sub> come from the molecules being broken down, not from the oxygen you breathe in.">It combines with carbon to form carbon dioxide in the Krebs cycle</button>
+  <button data-ok data-why="Oxygen accepts electrons and protons at the end of the chain, forming water. This keeps electrons flowing.">It is the final electron acceptor, forming water</button>
+</div>
+<div class="check">
+  <p class="check-q">Which statement describes chemiosmosis?</p>
+  <button data-why="This is electron transport. It builds the gradient, but it is not chemiosmosis itself.">Electrons pass along carriers, releasing energy</button>
+  <button data-ok data-why="Protons move down their concentration gradient through ATP synthase, and this provides the energy for ATP synthesis.">Protons diffuse through ATP synthase, providing energy to make ATP</button>
+  <button data-why="This is substrate-level phosphorylation, which happens in glycolysis and the Krebs cycle.">A phosphate group is passed directly from another molecule to ADP</button>
+</div>
+
+<h2>Evaluate an inhibitor</h2>
+<p>Isolated mitochondria are given pyruvate and oxygen, and their oxygen uptake is measured. Cyanide is then added. Predict each change before you open the answer.</p>
+<div class="scroll"><table>
+<tr><th>Measurement</th><th>Change after cyanide, and why</th></tr>
+<tr><td>Oxygen uptake</td><td><details><summary>Show</summary>Falls sharply. Electrons are not reaching oxygen, so oxygen is not being reduced to water.</details></td></tr>
+<tr><td>ATP production</td><td><details><summary>Show</summary>Falls sharply. No electron flow means no proton gradient, so no chemiosmosis.</details></td></tr>
+<tr><td>Amount of reduced NAD</td><td><details><summary>Show</summary>Rises. Reduced NAD cannot pass its hydrogen to the chain, so it accumulates and NAD runs out.</details></td></tr>
+<tr><td>Carbon dioxide release</td><td><details><summary>Show</summary>Falls. Without NAD and FAD, the link reaction and Krebs cycle stop, and these are the stages that release CO<sub>2</sub>.</details></td></tr>
+</table></div>
+
+<div class="lost"><h3>Marks routinely lost</h3><ul>
+<li>Writing "oxygen is the final hydrogen acceptor" with nothing else. Say <b>final electron acceptor</b>, and that it forms water.</li>
+<li>Saying electrons "make ATP" directly. Electrons release energy that moves protons. The proton flow through ATP synthase makes ATP.</li>
+<li>Protons moving "by active transport" through ATP synthase. They return by facilitated diffusion, down their gradient.</li>
+<li>For cyanide, stopping at "no ATP is made". Follow the chain of consequences back to NAD and the Krebs cycle.</li>
+</ul></div>
+</main>
+<script src="module.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="respiration.js"></script>
+</body>
+</html>

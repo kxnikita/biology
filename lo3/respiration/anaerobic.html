@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Without oxygen | Aerobic and anaerobic respiration | IFY Biology</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<link rel="stylesheet" href="respiration.css">
+</head>
+<body data-page="anaerobic" data-lenses>
+<main>
+<span class="ac">AC3.12</span>
+<h1>Without oxygen</h1>
+<p class="lede">When oxygen runs out, the electron transport chain stops and reduced NAD has nowhere to deliver its hydrogen. The cell has one problem to solve: getting NAD back.</p>
+
+<div class="think"><p><b>Predict.</b> Glycolysis does not use oxygen. So why does glycolysis stop soon after oxygen runs out, unless the cell does something else?</p>
+<details><summary>Compare with this answer</summary><p>Glycolysis needs NAD to accept hydrogen from triose phosphate. Without the electron transport chain, reduced NAD is not converted back to NAD. When the NAD is used up, glycolysis stops and no ATP at all is made. Anaerobic respiration is a way of regenerating NAD so that glycolysis can keep making 2 ATP per glucose.</p></details></div>
+
+<h2>Two solutions</h2>
+<div class="switch" data-target="#ana" role="group" aria-label="Type of cell">
+  <button data-mode="animal">Animal cells</button>
+  <button data-mode="yeast">Yeast and plant cells</button>
+</div>
+<div id="ana">
+<div class="flow">
+  <div class="place l-location">Cytosol only. The mitochondrion is not involved.</div>
+  <div class="mol"><b>Glucose</b><span class="c" data-c="6"></span><span class="n">6C</span></div>
+  <div class="arrow"><span class="tag l-energy">net 2 ATP</span><span class="tag plain">glycolysis</span><span class="tag l-hydrogen">2 NAD → 2 reduced NAD</span></div>
+  <div class="pair"><div class="mol"><b>Pyruvate</b><span class="c" data-c="3"></span><span class="n">3C</span></div><div class="mol"><b>Pyruvate</b><span class="c" data-c="3"></span><span class="n">3C</span></div></div>
+  <div class="arrow" data-show="animal"><span class="tag l-hydrogen">2 reduced NAD → 2 NAD</span><span class="tag plain">pyruvate is reduced</span></div>
+  <div class="pair" data-show="animal"><div class="mol"><b>Lactate</b><span class="c" data-c="3"></span><span class="n">3C</span></div><div class="mol"><b>Lactate</b><span class="c" data-c="3"></span><span class="n">3C</span></div></div>
+  <div class="arrow" data-show="yeast"><span class="tag l-carbon">2 CO<sub>2</sub> released</span><span class="tag plain">decarboxylation</span></div>
+  <div class="arrow" data-show="yeast"><span class="tag l-hydrogen">2 reduced NAD → 2 NAD</span><span class="tag plain">reduction</span></div>
+  <div class="pair" data-show="yeast"><div class="mol"><b>Ethanol</b><span class="c" data-c="2"></span><span class="n">2C</span></div><div class="mol"><b>Ethanol</b><span class="c" data-c="2"></span><span class="n">2C</span></div></div>
+</div>
+<div data-show="animal">
+  <p><b>Lactate fermentation.</b> Pyruvate accepts hydrogen from reduced NAD and is reduced to lactate. NAD is regenerated and goes back to glycolysis.</p>
+  <div class="note"><p><b>Word equation:</b> glucose → lactate (lactic acid) + ATP</p></div>
+  <p><b>Reversible.</b> Lactate still contains most of the energy from glucose. It is carried in the blood to the liver. When oxygen is available again it can be converted back to pyruvate and respired aerobically to carbon dioxide and water.</p>
+</div>
+<div data-show="yeast">
+  <p><b>Ethanol fermentation.</b> Pyruvate first loses carbon dioxide. The 2C product then accepts hydrogen from reduced NAD and is reduced to ethanol. NAD is regenerated and goes back to glycolysis.</p>
+  <div class="note"><p><b>Word equation:</b> glucose → ethanol + carbon dioxide + ATP</p></div>
+  <p><b>Not reversible.</b> The carbon dioxide diffuses away and the ethanol is not broken down further.</p>
+</div>
+</div>
+
+<h2>The four questions</h2>
+<div class="four">
+  <div class="l-carbon"><h3>Carbon</h3><p>Animals: all six carbons stay in two lactate. Yeast and plants: two leave as CO<sub>2</sub> and four stay in two ethanol. Glucose is only partly broken down.</p></div>
+  <div class="l-energy"><h3>Energy</h3><p>Net 2 ATP per glucose, all from glycolysis. Most of the energy is still in lactate or ethanol.</p></div>
+  <div class="l-hydrogen"><h3>Hydrogen and electrons</h3><p>Reduced NAD gives its hydrogen to pyruvate (or to the 2C product from pyruvate) and NAD is regenerated. No oxygen, no water formed.</p></div>
+  <div class="l-location"><h3>Location</h3><p>Cytosol only. No link reaction, no Krebs cycle, no electron transport chain.</p></div>
+</div>
+
+<h2>Compare the yields</h2>
+<div class="scroll"><table>
+<tr><th></th><th>Aerobic respiration</th><th>Anaerobic respiration</th></tr>
+<tr><td>Oxygen</td><td>Required</td><td>Not used</td></tr>
+<tr><td>Stages</td><td>Glycolysis, link reaction, Krebs cycle, electron transport chain</td><td>Glycolysis, then fermentation</td></tr>
+<tr><td>Where</td><td>Cytosol and mitochondrion</td><td>Cytosol only</td></tr>
+<tr><td>Breakdown of glucose</td><td>Complete, to CO<sub>2</sub> and water</td><td>Incomplete, to lactate, or to ethanol and CO<sub>2</sub></td></tr>
+<tr><td>How ATP is made</td><td>Substrate-level phosphorylation and oxidative phosphorylation</td><td>Substrate-level phosphorylation only</td></tr>
+<tr><td>ATP for each glucose</td><td>Many. About 30 or more, see the note below.</td><td>2 (net)</td></tr>
+</table></div>
+<div class="note"><p><b>About the aerobic total.</b> Textbooks give different totals for one glucose, commonly between about 30 and 38 ATP, because the number depends on assumptions about the electron transport chain. Use the figure given in your lectures. What you must be able to explain is why the aerobic yield is so much higher: the hydrogen carried by reduced NAD and reduced FAD is used in oxidative phosphorylation, and in anaerobic respiration it is not.</p></div>
+
+<h2>The oxygen debt</h2>
+<p>During hard exercise, muscle cells may not receive oxygen fast enough, so they respire anaerobically as well and lactate builds up. After the exercise ends you keep breathing deeply.</p>
+<p>The <b>oxygen debt</b> is the volume of oxygen needed after exercise to oxidise the lactate that has built up and to restore the body's oxygen reserves.</p>
+
+<figure class="figure">
+<svg viewBox="0 0 640 300" role="img" aria-label="Sketch graph of oxygen uptake against time. Uptake rises during exercise and falls slowly back to the resting level afterwards. The area above resting level after exercise is the oxygen debt.">
+  <line x1="60" y1="20" x2="60" y2="250" stroke="#16233a" stroke-width="2"/><line x1="60" y1="250" x2="620" y2="250" stroke="#16233a" stroke-width="2"/>
+  <text x="340" y="288" text-anchor="middle" font-size="14">Time</text><text transform="translate(22 140) rotate(-90)" text-anchor="middle" font-size="14">Oxygen uptake</text>
+  <line x1="60" y1="210" x2="620" y2="210" stroke="#9aa6b4" stroke-dasharray="5 5"/><text x="612" y="228" text-anchor="end" font-size="13" fill="#4a5a72">resting level</text>
+  <path d="M380 70 C420 150 470 200 590 210 L380 210 Z" fill="#fdf3d7" stroke="none"/>
+  <path d="M60 210 L150 210 C190 210 200 70 250 70 L380 70 C420 150 470 200 590 210 L620 210" fill="none" stroke="#1f4e79" stroke-width="3"/>
+  <line x1="150" y1="250" x2="150" y2="40" stroke="#16233a" stroke-dasharray="3 4"/><line x1="380" y1="250" x2="380" y2="40" stroke="#16233a" stroke-dasharray="3 4"/>
+  <text x="150" y="36" text-anchor="middle" font-size="13">exercise starts</text><text x="380" y="36" text-anchor="middle" font-size="13">exercise stops</text>
+  <text x="442" y="196" font-size="14" font-weight="900" fill="#8a5a00">oxygen debt</text>
+</svg>
+<figcaption>A sketch to show the idea, not measured data. Oxygen uptake stays above the resting level after exercise stops.</figcaption>
+</figure>
+
+<div class="check">
+  <p class="check-q">What is the purpose of converting pyruvate to lactate in a muscle cell?</p>
+  <button data-why="No ATP is made in the conversion of pyruvate to lactate. The ATP comes from glycolysis.">To make extra ATP from pyruvate</button>
+  <button data-ok data-why="Reducing pyruvate to lactate oxidises reduced NAD back to NAD, which glycolysis needs in order to continue.">To regenerate NAD so that glycolysis can continue</button>
+  <button data-why="Lactate is not a store made on purpose. It is the product of regenerating NAD.">To store energy for later</button>
+</div>
+<div class="check">
+  <p class="check-q">Which product is made in anaerobic respiration in yeast but not in human muscle?</p>
+  <button data-why="ATP is made in both, by glycolysis.">ATP</button>
+  <button data-why="Lactate is the product in animal cells.">Lactate</button>
+  <button data-ok data-why="Ethanol fermentation includes a decarboxylation step. Lactate fermentation does not release CO<sub>2</sub>.">Carbon dioxide</button>
+</div>
+
+<div class="lost"><h3>Marks routinely lost</h3><ul>
+<li>Saying fermentation "produces ATP". The 2 ATP come from glycolysis. Fermentation regenerates NAD.</li>
+<li>Saying anaerobic respiration in animals produces carbon dioxide. It does not.</li>
+<li>Writing "NADH is reduced to NAD". Reduced NAD is <b>oxidised</b> to NAD, and pyruvate is reduced.</li>
+<li>Describing oxygen debt as "oxygen owed" without saying what the oxygen is used for.</li>
+</ul></div>
+</main>
+<script src="module.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="respiration.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Putting it together | Aerobic and anaerobic respiration | IFY Biology</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<link rel="stylesheet" href="respiration.css">
+</head>
+<body data-page="connect">
+<main>
+<span class="ac">AC3.8 to AC3.12</span>
+<h1>Putting it together</h1>
+<p class="lede">You have followed one glucose through every stage. Now close your notes and rebuild the pathway from the four questions.</p>
+
+<h2>Four stages, four questions</h2>
+<p>Say each answer aloud or write it down before you open the cell.</p>
+<div class="scroll wide"><table>
+<tr><th>Stage</th><th>Carbon</th><th>Energy</th><th>Hydrogen and electrons</th><th>Location</th></tr>
+<tr><td><b>Glycolysis</b></td>
+ <td><details><summary>Show</summary>Glucose (6C) → 2 pyruvate (3C). No CO<sub>2</sub>.</details></td>
+ <td><details><summary>Show</summary>2 ATP used, 4 made. Net 2 ATP by substrate-level phosphorylation.</details></td>
+ <td><details><summary>Show</summary>2 NAD reduced to 2 reduced NAD.</details></td>
+ <td><details><summary>Show</summary>Cytosol.</details></td></tr>
+<tr><td><b>Link reaction</b></td>
+ <td><details><summary>Show</summary>2 pyruvate (3C) → 2 acetyl coenzyme A (2C) + 2 CO<sub>2</sub>.</details></td>
+ <td><details><summary>Show</summary>No ATP made.</details></td>
+ <td><details><summary>Show</summary>2 reduced NAD.</details></td>
+ <td><details><summary>Show</summary>Matrix of the mitochondrion.</details></td></tr>
+<tr><td><b>Krebs cycle</b></td>
+ <td><details><summary>Show</summary>2C joins oxaloacetate (4C) to form citrate (6C). 4 CO<sub>2</sub> released in two turns.</details></td>
+ <td><details><summary>Show</summary>2 ATP by substrate-level phosphorylation.</details></td>
+ <td><details><summary>Show</summary>6 reduced NAD and 2 reduced FAD.</details></td>
+ <td><details><summary>Show</summary>Matrix of the mitochondrion.</details></td></tr>
+<tr><td><b>Electron transport chain</b></td>
+ <td><details><summary>Show</summary>None.</details></td>
+ <td><details><summary>Show</summary>Electrons release energy, protons are moved, and chemiosmosis through ATP synthase makes most of the ATP.</details></td>
+ <td><details><summary>Show</summary>Reduced NAD and reduced FAD give up hydrogen and are regenerated. Oxygen accepts electrons and protons to form water.</details></td>
+ <td><details><summary>Show</summary>Cristae (inner membrane) of the mitochondrion.</details></td></tr>
+</table></div>
+
+<h2>The ledger for one glucose</h2>
+<div class="scroll"><table class="fill">
+<tr><th>Stage</th><th>ATP made directly</th><th>Reduced NAD</th><th>Reduced FAD</th><th>CO<sub>2</sub></th></tr>
+<tr><td>Glycolysis</td><td><input aria-label="Glycolysis ATP, net" data-a="2" inputmode="numeric"> net</td><td><input aria-label="Glycolysis reduced NAD" data-a="2" inputmode="numeric"></td><td><input aria-label="Glycolysis reduced FAD" data-a="0" inputmode="numeric"></td><td><input aria-label="Glycolysis carbon dioxide" data-a="0" inputmode="numeric"></td></tr>
+<tr><td>Link reaction</td><td><input aria-label="Link reaction ATP" data-a="0" inputmode="numeric"></td><td><input aria-label="Link reaction reduced NAD" data-a="2" inputmode="numeric"></td><td><input aria-label="Link reaction reduced FAD" data-a="0" inputmode="numeric"></td><td><input aria-label="Link reaction carbon dioxide" data-a="2" inputmode="numeric"></td></tr>
+<tr><td>Krebs cycle</td><td><input aria-label="Krebs cycle ATP" data-a="2" inputmode="numeric"></td><td><input aria-label="Krebs cycle reduced NAD" data-a="6" inputmode="numeric"></td><td><input aria-label="Krebs cycle reduced FAD" data-a="2" inputmode="numeric"></td><td><input aria-label="Krebs cycle carbon dioxide" data-a="4" inputmode="numeric"></td></tr>
+<tr><th>Total before the electron transport chain</th><td><input aria-label="Total ATP" data-a="4" inputmode="numeric"></td><td><input aria-label="Total reduced NAD" data-a="10" inputmode="numeric"></td><td><input aria-label="Total reduced FAD" data-a="2" inputmode="numeric"></td><td><input aria-label="Total carbon dioxide" data-a="6" inputmode="numeric"></td></tr>
+</table></div>
+<p>The electron transport chain then uses the 10 reduced NAD and 2 reduced FAD to make most of the ATP by oxidative phosphorylation. Textbooks give different totals for one glucose, so use the figure from your lectures.</p>
+<div class="check">
+  <p class="check-q">Three glucose molecules are respired aerobically. How many CO<sub>2</sub> are released, and how many ATP are made directly, before the electron transport chain?</p>
+  <button data-why="Those are the figures for one glucose.">6 CO<sub>2</sub> and 4 ATP</button>
+  <button data-ok data-why="3 × 6 = 18 CO<sub>2</sub> and 3 × 4 = 12 ATP by substrate-level phosphorylation.">18 CO<sub>2</sub> and 12 ATP</button>
+  <button data-why="The CO<sub>2</sub> is right, but 4 ATP are made directly for each glucose, not 2.">18 CO<sub>2</sub> and 6 ATP</button>
+</div>
+
+<h2>Put the electron transport chain in order</h2>
+<div class="order">
+<ol class="order-src" hidden>
+  <li>Reduced NAD and reduced FAD transfer hydrogen to carriers in the inner membrane</li>
+  <li>Hydrogen atoms split into protons and electrons</li>
+  <li>Electrons pass along the carriers, releasing energy</li>
+  <li>Protons are transferred into the intermembrane space</li>
+  <li>Protons return to the matrix through ATP synthase</li>
+  <li>ATP is made from ADP and P<sub>i</sub></li>
+</ol>
+</div>
+<p class="small">Oxygen accepts the electrons at the end of the chain throughout, which keeps the whole sequence running.</p>
+
+<h2>Explain it</h2>
+<p>Write your answer first. Then open the points and tick the ones you made.</p>
+<details><summary>1. Trace the six carbon atoms of glucose through aerobic respiration.</summary>
+<ul><li>Glucose (6C) is converted to two pyruvate (3C) in glycolysis, with no carbon lost.</li><li>In the link reaction each pyruvate is decarboxylated, releasing 2 CO<sub>2</sub> and leaving two 2C acetyl groups.</li><li>Each acetyl group enters the Krebs cycle, and two CO<sub>2</sub> are released on each turn, 4 CO<sub>2</sub> in total.</li><li>Six CO<sub>2</sub> are released for each glucose.</li></ul></details>
+<details><summary>2. Compare how ATP is made in glycolysis and in the electron transport chain.</summary>
+<ul><li>Glycolysis: substrate-level phosphorylation. A phosphate group is transferred directly to ADP. It happens in the cytosol and needs no membrane.</li><li>Electron transport chain: oxidative phosphorylation. Energy from electrons builds a proton gradient across the inner membrane, and protons flowing through ATP synthase provide the energy to make ATP (chemiosmosis).</li><li>Far more ATP is made by oxidative phosphorylation.</li></ul></details>
+<details><summary>3. Explain why oxygen is needed for aerobic respiration to continue.</summary>
+<ul><li>Oxygen is the final electron acceptor at the end of the electron transport chain, forming water.</li><li>Without it, electrons cannot leave the chain and electron flow stops.</li><li>No protons are moved, so there is no proton gradient and no ATP from chemiosmosis.</li><li>Reduced NAD and reduced FAD are not converted back to NAD and FAD, so the link reaction and Krebs cycle stop.</li></ul></details>
+<details><summary>4. Predict what happens to the amount of reduced NAD in a cell when the electron transport chain is inhibited, and explain the effect on the Krebs cycle.</summary>
+<ul><li>Reduced NAD builds up because it cannot pass its hydrogen to the carriers.</li><li>The amount of NAD falls.</li><li>The Krebs cycle (and link reaction) need NAD to accept hydrogen in dehydrogenation, so they slow down and stop.</li></ul></details>
+<details><summary>5. Compare what happens to pyruvate in a muscle cell and in a yeast cell when there is no oxygen.</summary>
+<ul><li>Muscle: pyruvate is reduced to lactate by reduced NAD. No CO<sub>2</sub> is released. Reversible.</li><li>Yeast: pyruvate is decarboxylated, releasing CO<sub>2</sub>, and the product is reduced to ethanol by reduced NAD. Not reversible.</li><li>Both regenerate NAD so that glycolysis can continue to make a net 2 ATP for each glucose.</li></ul></details>
+<details><summary>6. A plant is kept in bright light. Is it respiring? Explain.</summary>
+<ul><li>Yes. All living cells need ATP all the time, so respiration continues in the light and in the dark.</li><li>Photosynthesis and respiration are separate processes in different organelles.</li></ul></details>
+<details><summary>7. In a respirometer, 3.0 g of seeds take up a corrected volume of 18 mm³ of oxygen in 6 minutes. Calculate the rate for each gram.</summary>
+<ul><li>18 ÷ 6 = 3 mm³ min<sup>−1</sup></li><li>3 ÷ 3.0 = 1 mm³ g<sup>−1</sup> min<sup>−1</sup></li></ul></details>
+
+<h2>Longer answers</h2>
+<p>These are written in the style of 10-mark extended questions. They are practice questions written for this site, not past examination questions. Allow about 15 minutes each, then compare with the points.</p>
+<details><summary>A. (a) Outline the main steps of glycolysis. [5] (b) Describe how ATP is produced in the electron transport chain. [5]</summary>
+<p><b>(a)</b> Any five:</p><ul><li>occurs in the cytosol</li><li>glucose is phosphorylated using 2 ATP</li><li>forming fructose 1,6-bisphosphate (6C)</li><li>which splits into two triose phosphate (3C)</li><li>triose phosphate is oxidised to pyruvate, and NAD is reduced</li><li>4 ATP made by substrate-level phosphorylation, a net gain of 2 ATP</li></ul>
+<p><b>(b)</b> Any five:</p><ul><li>reduced NAD and reduced FAD transfer hydrogen to carriers in the inner mitochondrial membrane</li><li>hydrogen splits into protons and electrons</li><li>electrons pass along the chain, releasing energy</li><li>energy is used to transfer protons into the intermembrane space</li><li>protons return to the matrix through ATP synthase by facilitated diffusion</li><li>providing energy to make ATP from ADP and P<sub>i</sub> (chemiosmosis)</li><li>oxygen is the final electron acceptor, forming water</li></ul></details>
+<details><summary>B. (a) Explain the effect of cyanide on aerobic respiration. [6] (b) Explain why anaerobic respiration releases much less ATP for each glucose than aerobic respiration. [4]</summary>
+<p><b>(a)</b> Any six:</p><ul><li>cyanide inhibits the final carrier of the electron transport chain</li><li>electrons cannot be passed to oxygen</li><li>electron flow along the chain stops</li><li>protons are no longer transferred into the intermembrane space, so the proton gradient is lost</li><li>no proton flow through ATP synthase, so no ATP by oxidative phosphorylation</li><li>reduced NAD and reduced FAD are not converted back to NAD and FAD</li><li>so the link reaction and Krebs cycle stop</li><li>only glycolysis can continue, giving far less ATP</li></ul>
+<p><b>(b)</b> Any four:</p><ul><li>only glycolysis takes place, giving a net 2 ATP</li><li>ATP is made only by substrate-level phosphorylation</li><li>no oxidative phosphorylation, because there is no oxygen to act as final electron acceptor</li><li>reduced NAD is used to reduce pyruvate, so its hydrogen is not used to make ATP</li><li>glucose is only partly broken down, and lactate or ethanol still contain energy</li></ul></details>
+</main>
+<script src="module.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="respiration.js"></script>
+</body>
+</html>

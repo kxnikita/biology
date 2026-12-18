@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Link reaction | Aerobic and anaerobic respiration | IFY Biology</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<link rel="stylesheet" href="respiration.css">
+</head>
+<body data-page="link" data-lenses>
+<main>
+<span class="ac">AC3.9</span>
+<h1>Link reaction</h1>
+<p class="lede">Pyruvate cannot enter the Krebs cycle as it is. The link reaction trims it from three carbons to two and hands it over.</p>
+
+<h2>Step through it</h2>
+<p>This is drawn for one pyruvate. It happens twice for each glucose.</p>
+<div class="stepper">
+<div class="flow">
+  <div class="mol" data-at="1"><b>Pyruvate</b><span class="c" data-c="3"></span><span class="n">3C, made in the cytosol</span></div>
+  <div class="arrow"><span class="tag plain">enters the mitochondrion</span></div>
+  <div class="place l-location" style="margin:0 0 .2rem">Matrix of the mitochondrion</div>
+  <div class="arrow" data-from="2"><span class="tag l-carbon">CO<sub>2</sub> released</span><span class="tag plain">decarboxylation</span></div>
+  <div class="arrow" data-from="3"><span class="tag l-hydrogen">NAD → reduced NAD</span><span class="tag plain">dehydrogenation</span></div>
+  <div class="arrow" data-from="4"><span class="tag plain">+ coenzyme A</span></div>
+  <div class="mol" data-from="4" data-at="4"><b>Acetyl coenzyme A</b><span class="c" data-c="2"></span><span class="n">2C</span></div>
+</div>
+<ol class="stepper-text">
+  <li><b>Pyruvate enters the mitochondrion.</b> It moves from the cytosol into the matrix.</li>
+  <li><b>Decarboxylation.</b> One carbon atom is removed and released as carbon dioxide. This is the first carbon dioxide released in respiration.</li>
+  <li><b>Dehydrogenation.</b> Hydrogen is removed and accepted by NAD, forming reduced NAD.</li>
+  <li><b>Combination with coenzyme A.</b> The 2C fragment that remains combines with coenzyme A to form acetyl coenzyme A, which carries it into the Krebs cycle.</li>
+</ol>
+</div>
+
+<div class="ledger"><h3>Ledger after the link reaction, for one glucose</h3><dl>
+<div class="l-energy"><dt>ATP made directly</dt><dd>2 net</dd></div>
+<div class="l-hydrogen"><dt>Reduced NAD</dt><dd>4</dd></div>
+<div class="l-hydrogen"><dt>Reduced FAD</dt><dd>0</dd></div>
+<div class="l-carbon"><dt>CO<sub>2</sub> released</dt><dd>2</dd></div>
+</dl></div>
+
+<h2>The four questions</h2>
+<div class="four">
+  <div class="l-carbon"><h3>Carbon</h3><p>3C → 2C + CO<sub>2</sub>. For one glucose: two pyruvate give two acetyl coenzyme A and 2 CO<sub>2</sub>.</p></div>
+  <div class="l-energy"><h3>Energy</h3><p>No ATP is made in the link reaction. The energy is carried forward in acetyl coenzyme A and reduced NAD.</p></div>
+  <div class="l-hydrogen"><h3>Hydrogen and electrons</h3><p>One reduced NAD for each pyruvate, so 2 reduced NAD for each glucose.</p></div>
+  <div class="l-location"><h3>Location</h3><p>Matrix of the mitochondrion, where the enzymes for the link reaction and the Krebs cycle are found.</p></div>
+</div>
+
+<div class="check">
+  <p class="check-q">For one molecule of glucose, how many molecules of carbon dioxide are released in the link reaction?</p>
+  <button data-why="That is the number for one pyruvate. One glucose gives two pyruvate.">1</button>
+  <button data-ok data-why="One CO<sub>2</sub> for each pyruvate, and each glucose gives two pyruvate.">2</button>
+  <button data-why="Only one carbon is removed from each pyruvate here. The remaining carbons are released in the Krebs cycle.">3</button>
+  <button data-why="Six is the total for the whole of aerobic respiration.">6</button>
+</div>
+<div class="check">
+  <p class="check-q">Which statement about the link reaction is correct?</p>
+  <button data-why="No ATP is made in the link reaction.">It makes 2 ATP by substrate-level phosphorylation</button>
+  <button data-why="NAD is reduced, because it accepts hydrogen.">Pyruvate is reduced and NAD is oxidised</button>
+  <button data-ok data-why="Pyruvate loses a carbon as CO<sub>2</sub> (decarboxylation) and loses hydrogen to NAD (dehydrogenation).">Pyruvate is decarboxylated and dehydrogenated</button>
+</div>
+
+<div class="lost"><h3>Marks routinely lost</h3><ul>
+<li>Forgetting to double the products for one glucose.</li>
+<li>Writing "acetyl" or "coenzyme A" alone. The product is acetyl coenzyme A.</li>
+<li>Claiming ATP is made here.</li>
+</ul></div>
+</main>
+<script src="module.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script src="respiration.js"></script>
+</body>
+</html>
