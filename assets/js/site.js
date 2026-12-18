@@ -39,7 +39,7 @@
     function drawRail() {
       rail.innerHTML = '<h2>' + M.railTitle + '</h2><ol>' + M.pages.map(function (p) {
         var cls = (p.id === pageId ? 'here ' : '') + (mine[p.id] ? 'done' : '');
-        return '<li class="' + cls + '"><a href="' + p.file + '"' + (p.id === pageId ? ' aria-current="page"' : '') + '>' +
+        return (p.group ? '<li class="group">' + p.group + '</li>' : '') + '<li class="' + cls + '"><a href="' + p.file + '"' + (p.id === pageId ? ' aria-current="page"' : '') + '>' +
           p.title + (p.where ? '<span class="where">' + p.where + '</span>' : '') +
           (mine[p.id] ? '<span class="where">Done</span>' : '') + '</a></li>';
       }).join('') + '</ol>';

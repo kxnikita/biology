@@ -1,7 +1,7 @@
 /* Behaviour used only by the respiration pages. */
 (function () {
   'use strict';
-  /* ---- cell map on "The big picture" ---- */
+  /* ---- cell map on "Four stages, three places" ---- */
   var map = document.getElementById('cellmap');
   if (map) {
     var info = {

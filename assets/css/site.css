@@ -41,6 +41,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .rail li.here::before{border-color:var(--blue);box-shadow:0 0 0 4px var(--wash)}
 .rail a{text-decoration:none;color:var(--ink);font-weight:700;display:block;line-height:1.25}
 .rail li.here a{color:var(--blue)}
+.rail li.group{padding:.5rem 0 .6rem 1.9rem;font-size:.8rem;font-weight:900;color:var(--blue)}
+.rail li.group::before{display:none}
 .rail .where{display:block;font-size:.82rem;color:var(--ink-soft);font-weight:400}
 main{padding:2rem clamp(1.1rem,4vw,3.5rem) 4rem;min-width:0}
 main > *{max-width:var(--measure)}
@@ -160,6 +162,17 @@ td details{margin:0}
 svg text{font-family:Lato,Arial,sans-serif}
 .hot{cursor:pointer}
 .hot:hover .zone,.hot:focus .zone,.hot.sel .zone{stroke:var(--amber);stroke-width:5}
+
+.why{margin:0 0 1.3rem;padding:.9rem 1.1rem;border:2px solid var(--blue);border-radius:.7rem;background:#fff;font-size:1.08rem}
+.why b{display:block;font-size:.88rem;color:var(--blue);margin-bottom:.15rem}
+.uses,.demos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0}
+.uses > div{border-top:5px solid var(--teal);background:#fff;padding:.7rem 1rem;border-radius:0 0 .5rem .5rem;border-left:1.5px solid var(--line);border-right:1.5px solid var(--line);border-bottom:1.5px solid var(--line)}
+.uses h3,.demos h3{margin:0 0 .3rem}
+.uses p{margin:0;font-size:.98rem}
+.demos .flow{margin:.5rem 0}.demos .mol{min-width:8rem}.demos p{font-size:.97rem}
+.twoflow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.twoflow .mol{min-width:0}
+@media (max-width:700px){.uses,.demos,.twoflow{grid-template-columns:1fr}}
 
 /* ---------- hub ---------- */
 .hub{max-width:62rem;margin:0 auto;padding:3rem 1.4rem 4rem}
